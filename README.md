@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Bibhuti Budha Chhetri 👋
 
-<!--
-**bibhuti-bc/bibhuti-bc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently studying **BSc (Hons) Computing** at The British College, Kathmandu.
 
-Here are some ideas to get you started:
+I'm a beginner in programming and currently learning Python and exploring different areas of computing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### My Interests
+- Front-end development and UI/UX design.
+- Back-end development.
+- Learning new programming languages.
+- Exploring new technologies.
+
+### Currently Learning
+- Python
+- Git and GitHub
+- Programming fundamentals
+
+I'm looking forward to improving my coding skills and building new projects as I continue my learning journey.
